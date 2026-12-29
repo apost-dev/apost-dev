@@ -114,7 +114,7 @@
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/apostolos-kopalidis">
-    <img src="https://img.shields.io/badge/LinkedIn-24292e?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=24292e" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/apostolis.kop/">
