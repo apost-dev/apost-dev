@@ -1,11 +1,23 @@
-<br />
+<br>
 
-### Hi, I'm Apostolis 👋
+<h1 align="center">Hi, I'm Apostolis 👋</h1>
 
-> **Backend Software Engineer** with a background in **Mathematics** and **Machine Learning**. 
-> Based in Europe — building reliable, data-driven APIs and backend services with **Java**, **Python**, and **Spring Boot**.
+<h3 align="center">Backend Software Engineer</h3>
 
-`Coding` ◾ `Math` ◾ `Data` ◾ `Aesthetics`
+<p align="center">
+  Building reliable, data-driven APIs and backend services with
+  <strong>Java, Python, and Spring Boot.</strong>
+</p>
+
+<p align="center">
+  🎓 Mathematics & Machine Learning background &nbsp;·&nbsp; 🌍 Based in Europe
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,docker&theme=dark" alt="Java, Spring Boot, Python, PostgreSQL, Docker" height="42" />
+</p>
+
+<br>
 
 ---
 
