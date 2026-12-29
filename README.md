@@ -96,7 +96,8 @@
 <p align="center">
   🌍 <strong>Location:</strong> Based in Europe<br>
   ☕ <strong>Fueled by:</strong> Memes & coffee<br>
-  📷 <strong>Offline:</strong> City walks, capturing moments, reading & binge watchingfavorite TV shows
+  📷 <strong>Offline:</strong> City walks, capturing moments, 
+  reading & binge watching myfavorite TV shows
 </p>
 
 <br>
