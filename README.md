@@ -31,7 +31,7 @@
 
 <img src="https://skillicons.dev/icons?i=linux,debian,docker,git,vim,powershell&theme=dark" alt="Linux, Debian, Docker, Git, Vim, PowerShell" height="42" />
 
-`Linux` · `Debian` · `Docker` · `Podman` · `Git` · `Vim` · `Powershell`
+`Linux` · `Debian` · `Docker` · `Bash` · `Git` · `Vim` · `Powershell`
 
 ---
 
