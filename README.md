@@ -13,70 +13,108 @@
   🎓 Mathematics & Machine Learning background &nbsp;·&nbsp; 🌍 Based in Europe
 </p>
 
+<br>
+
+---
+
+<h3 align="center">🛠 Tech Stack</h3>
+
+<br>
+
+<p align="center"><strong>Languages</strong></p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,docker&theme=dark" alt="Java, Spring Boot, Python, PostgreSQL, Docker" height="42" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html&theme=dark" alt="Java, Python, C++, JavaScript, HTML" height="42" />
+</p>
+
+<p align="center">
+  <code>Java</code> · <code>Python</code> · <code>SQL</code> · <code>R</code> · <code>C++</code> · <code>JavaScript</code> · <code>HTML</code>
+</p>
+
+<br>
+
+<p align="center"><strong>Frameworks & Data</strong></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,vite,nginx&theme=dark" alt="Spring Boot, FastAPI, PostgreSQL, MySQL, Vite, Nginx" height="42" />
+</p>
+
+<p align="center">
+  <code>Spring Boot</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>MariaDB</code> · <code>Vite</code> · <code>Nginx</code>
+</p>
+
+<br>
+
+<p align="center"><strong>Systems & Tooling</strong></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,debian,docker,bash,git,vim,powershell&theme=dark" alt="Linux, Debian, Docker, Bash, Git, Vim, PowerShell" height="42" />
+</p>
+
+<p align="center">
+  <code>Linux</code> · <code>Debian</code> · <code>Docker</code> · <code>Bash</code> · <code>Git</code> · <code>Vim</code> · <code>Powershell</code>
 </p>
 
 <br>
 
 ---
 
-### 🛠 Tech Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,postgres,cpp,js,html&theme=dark" alt="Java, Python, PostgreSQL, C++, JavaScript, HTML" height="42" />
-
-`Java` · `Python` · `SQL` · `R` · `C++` · `JavaScript` · `HTML`
-
-<br />
-
-**Frameworks & Data**
-
-<img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,vite,nginx&theme=dark" alt="Spring Boot, FastAPI, PostgreSQL, MySQL, Vite, Nginx" height="42" />
-
-`Spring Boot` · `FastAPI` · `PostgreSQL` · `MariaDB` · `Vite` · `Nginx`
-
-<br />
-
-**Systems & Tooling**
-
-<img src="https://skillicons.dev/icons?i=linux,debian,docker,git,vim,powershell&theme=dark" alt="Linux, Debian, Docker, Git, Vim, PowerShell" height="42" />
-
-`Linux` · `Debian` · `Docker` · `Bash` · `Git` · `Vim` · `Powershell`
-
----
-
-### 🎓 Background & Education
-
-**Backend Software Engineer** · `Present`  
-*Industry*  
-Production REST APIs, backend architecture & containerized microservices
+<h3 align="center">🎓 Background & Education</h3>
 
 <br>
 
-**MSc in Data Science & ML** · `2025`  
-*Hellenic Open University*  
-Statistical modeling, neural networks & applied Python engineering
+<p align="center">
+  <strong>Backend Software Engineer</strong> · <code>Present</code><br>
+  <em>Industry</em><br>
+  Production REST APIs, backend architecture & containerized microservices
+</p>
 
 <br>
 
-**BSc in Mathematics** · `2020`  
-*NKUA / EKPA*  
-Linear algebra, probability, optimization & analytical problem-solving
+<p align="center">
+  <strong>MSc in Data Science & ML</strong> · <code>2025</code><br>
+  <em>Hellenic Open University</em><br>
+  Statistical modeling, neural networks & applied Python engineering
+</p>
+
+<br>
+
+<p align="center">
+  <strong>BSc in Mathematics</strong> · <code>2020</code><br>
+  <em>NKUA / EKPA</em><br>
+  Linear algebra, probability, optimization & analytical problem-solving
+</p>
+
+<br>
 
 ---
 
-### ☕ Beyond Code
+<h3 align="center">☕ Beyond Code</h3>
 
-🌍 **Location:** Based in Europe  
-☕ **Fueled by:** Memes & coffee  
-📷 **Offline:** City walks, capturing moments, reading & binge watchingfavorite TV shows
+<br>
+
+<p align="center">
+  🌍 <strong>Location:</strong> Based in Europe<br>
+  ☕ <strong>Fueled by:</strong> Memes & coffee<br>
+  📷 <strong>Offline:</strong> City walks, capturing moments, reading & binge watchingfavorite TV shows
+</p>
+
+<br>
 
 ---
 
-### 📫 Connect
+<h3 align="center">📫 Connect</h3>
 
-[![All my socials](https://img.shields.io/badge/All_my_socials-24292e?style=for-the-badge&logo=linktree&logoColor=white)](https://apost-kop.carrd.co/)
-[![Instagram](https://img.shields.io/badge/Instagram-24292e?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/apostolis.kop/)
+<br>
 
+<p align="center">
+  <a href="https://apost-kop.carrd.co/">
+    <img src="https://img.shields.io/badge/All_my_socials-24292e?style=for-the-badge&logo=linktree&logoColor=white" alt="All my socials" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/apostolis.kop/">
+    <img src="https://img.shields.io/badge/Instagram-24292e?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  </a>
+</p>
+
+<br>
