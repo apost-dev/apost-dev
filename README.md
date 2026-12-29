@@ -57,5 +57,6 @@ offline: "City walks, capturing moments 📷, reading & binge watchingfavorite T
 
 ### 📫 Connect
 
-🌐 [**All my socials**](https://apost-kop.carrd.co/) &nbsp;·&nbsp; 📷 [**Instagram**](https://www.instagram.com/apostolis.kop/)
+[![All my socials](https://img.shields.io/badge/All_my_socials-24292e?style=for-the-badge&logo=linktree&logoColor=white)](https://apost-kop.carrd.co/)
+[![Instagram](https://img.shields.io/badge/Instagram-24292e?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/apostolis.kop/)
 
