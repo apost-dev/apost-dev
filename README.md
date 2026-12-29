@@ -37,21 +37,29 @@
 
 ### 🎓 Background & Education
 
-| Role / Degree | Institution | Year | Focus |
-| :--- | :--- | :--- | :--- |
-| **Backend Software Engineer** | *Industry* | `Present` | Production REST APIs, backend architecture & containerized microservices |
-| **MSc in Data Science & ML** | *Hellenic Open University* | `2025` | Statistical modeling, neural networks & applied Python engineering |
-| **BSc in Mathematics** | *NKUA / EKPA* | `2020` | Linear algebra, probability, optimization & analytical problem-solving |
+**Backend Software Engineer** · `Present`  
+*Industry*  
+Production REST APIs, backend architecture & containerized microservices
+
+<br>
+
+**MSc in Data Science & ML** · `2025`  
+*Hellenic Open University*  
+Statistical modeling, neural networks & applied Python engineering
+
+<br>
+
+**BSc in Mathematics** · `2020`  
+*NKUA / EKPA*  
+Linear algebra, probability, optimization & analytical problem-solving
 
 ---
 
 ### ☕ Beyond Code
 
-```yaml
-location: "Based in Europe 🌍"
-fueled by: "Memes & coffee ☕"
-offline: "City walks, capturing moments 📷, reading & binge watchingfavorite TV shows"
-```
+🌍 **Location:** Based in Europe  
+☕ **Fueled by:** Memes & coffee  
+📷 **Offline:** City walks, capturing moments, reading & binge watchingfavorite TV shows
 
 ---
 
