@@ -110,15 +110,15 @@
 
 <p align="center">
   <a href="https://apost-kop.carrd.co/">
-    <img src="https://img.shields.io/badge/All_my_socials-C4AD93?style=for-the-badge&logo=linktree&logoColor=24292E" alt="All my socials" />
+    <img src="https://img.shields.io/badge/All_my_socials-806B59?style=for-the-badge&logo=linktree&logoColor=24292E" alt="All my socials" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/apostolos-kopalidis">
-    <img src="https://img.shields.io/badge/LinkedIn-C4AD93?style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-806B59?style=for-the-badge" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/apostolis.kop/">
-    <img src="https://img.shields.io/badge/Instagram-C4AD93?style=for-the-badge&logo=instagram&logoColor=24292E" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-806B59?style=for-the-badge&logo=instagram&logoColor=24292E" alt="Instagram" />
   </a>
 </p>
 
