@@ -21,10 +21,12 @@
 
 <br>
 
-<p align="center"><strong>Languages</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Languages-60788A?style=flat-square" alt="Languages" />
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html&theme=dark" alt="Java, Python, C++, JavaScript, HTML" height="42" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html&theme=dark" alt="Java, Python, C++, JavaScript, HTML" height="40" />
 </p>
 
 <p align="center">
@@ -33,10 +35,12 @@
 
 <br>
 
-<p align="center"><strong>Frameworks & Data</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Frameworks_%26_Data-667B70?style=flat-square" alt="Frameworks & Data" />
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,vite,nginx&theme=dark" alt="Spring Boot, FastAPI, PostgreSQL, MySQL, Vite, Nginx" height="42" />
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,vite,nginx&theme=dark" alt="Spring Boot, FastAPI, PostgreSQL, MySQL, Vite, Nginx" height="40" />
 </p>
 
 <p align="center">
@@ -45,10 +49,12 @@
 
 <br>
 
-<p align="center"><strong>Systems & Tooling</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Systems_%26_Tooling-947A68?style=flat-square" alt="Systems & Tooling" />
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,debian,docker,bash,git,vim,powershell&theme=dark" alt="Linux, Debian, Docker, Bash, Git, Vim, PowerShell" height="42" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,docker,bash,git,vim,powershell&theme=dark" alt="Linux, Debian, Docker, Bash, Git, Vim, PowerShell" height="40" />
 </p>
 
 <p align="center">
@@ -96,8 +102,7 @@
 <p align="center">
   🌍 <strong>Location:</strong> Based in Europe<br>
   ☕ <strong>Fueled by:</strong> Memes & coffee<br>
-  📷 <strong>Offline:</strong> City walks, capturing moments, 
-  reading & binge watching myfavorite TV shows
+  📷 <strong>Offline:</strong> City walks, capturing moments, reading & binge watching my favorite TV shows
 </p>
 
 <br>
@@ -110,7 +115,7 @@
 
 <p align="center">
   <a href="https://apost-kop.carrd.co/">
-    <img src="https://img.shields.io/badge/All_my_socials-806B59?style=for-the-badge&logo=linktree&logoColor=24292E" alt="All my socials" />
+    <img src="https://img.shields.io/badge/All_my_socials-806B59?style=for-the-badge&logo=linktree&logoColor=white" alt="All my socials" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/apostolos-kopalidis">
@@ -118,9 +123,8 @@
   </a>
   &nbsp;
   <a href="https://www.instagram.com/apostolis.kop/">
-    <img src="https://img.shields.io/badge/Instagram-806B59?style=for-the-badge&logo=instagram&logoColor=24292E" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-806B59?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
-
 
 <br>
